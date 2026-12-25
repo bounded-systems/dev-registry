@@ -2,6 +2,8 @@
 
 # DevRegistry
 
+> **This is a plan, not a working registry.** The text below describes the intended design. The build and push scripts are placeholders, no workflow builds on commit, and `docker-compose.yml` names a placeholder image, so it does not start.
+
 ## 1. Project Overview
 
 `DevRegistry` is a local-first container registry and devcontainer build system designed to streamline development workflows. It provides a robust, `OCI`-compatible environment for building, storing, and managing container images directly on your local machine, while also offering seamless integration with `Git`, devcontainers, and advanced traceability features.
